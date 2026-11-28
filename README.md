@@ -26,4 +26,6 @@
    ```bash
    git clone <https://github.com/Wolias/Flutter_Lab9>
    cd slot_machine_podbereznikov
+## Сборка APK
+[Скачать SlotMachine_Lab10.apk](https://github.com/Wolias/Flutter_Lab10/releases/download/untagged-573d19fe133986754316/SlotMachine_Lab10.apk)
 
